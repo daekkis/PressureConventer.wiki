@@ -5,4 +5,7 @@ Seuraavassa kuvassa on suunnitelma siitä, miten käyttöliittymän eri komponen
 
 
 
-### 
+### Syötteen järkevyystarkistus
+
+
+### Virheilmoituksen luontilogiikka
